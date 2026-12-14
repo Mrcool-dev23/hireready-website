@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  background-color: #020E3A;
+  width: 100%;
+  min-height: 80px;
+  margin: 0;
+  padding: 10px 16px;
+  box-sizing: border-box;
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.right-section {
+  color: white;
+  font-family: Arial;
+  font-weight: bold;
+  font-size: clamp(12px, 2vw, 18px);
+  text-align: right;
+  margin: 0;
+
+}
+
+.hero {
+  width: 100%;
+  min-height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 750px;
+}
+
+.hero h1 {
+  font-family: Arial;
+  font-size: clamp(30px, 7vw, 38px);
+  color: #020E3A;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: #1686D9;
+}
+
+.hero p {
+  font-family: Arial;
+  font-size: 17px;
+  color: #555;
+  line-height: 1.6;
+
+}
+
+.order-button {
+  display: inline-block;
+  background-color: #020E3A;
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  font-family: Arial;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.order-button:hover {
+  background-color: #1686D9;
+}
+
+.packages {
+
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+
+}
+
+.packages div {
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 15px 15px 15px 15px;
+  padding: 15px 15px 15px 15px;
+  border-radius: 15px;
+  background-color: #020E3A;
+  color: lightgray;
+  box-shadow: 4px 6px 8px rgba(0, 0, 0, 0.5);
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+
+}
+
+.btn a {
+  background-color: #7fc6fd;
+  border: none;
+  padding: 15px;
+  border-radius: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 5px;
+  color: black;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.how-it-works {
+  margin-top: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  color: #020E3A;
+}
+
+.how-it-works div {
+  margin: 15px;
+  color: #020E3A;
+}
+
+.why-us {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  color: #020E3A;
+}
+
+.why-us p {
+  margin: 10px;
+  color: #020E3A;
+}
+
+.footer {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0A1931;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  box-shadow: 0 -6px 8px rgba(0, 0, 0, 0.4);
+}
+
+.footer a {
+  color: white;
+}
